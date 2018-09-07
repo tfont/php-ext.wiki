@@ -2,7 +2,7 @@
 
 * ArrayList
   * AssociativeArray
-  * EnumerativeArray
+  * EnumerativeArray (Numerically Indexed)
 * DictionaryObject
 * BinaryString
 * FileSystem
