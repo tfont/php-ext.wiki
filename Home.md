@@ -14,6 +14,6 @@
 
 **Example of using scalar values for each data type**
 ```php
-$test = assign::string('test');
+$test = assign::BinaryString('test');
 $test->substring(1, 3)->length();
 ```
