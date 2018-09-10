@@ -11,3 +11,9 @@
 * Validation
 * (Object Serialization)
 * (Proxy Generation)
+
+**Example of using scalar values for each data type**
+```php
+$test = assign::string('test');
+$test->substring(1, 3)->length();
+```
