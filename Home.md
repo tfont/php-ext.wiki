@@ -18,5 +18,5 @@
 $char = $test->substring(1, 3)
              ->length();
 
-$length = assign:SmallInteger(char);
+$length = assign:SmallInteger($char);
 ```
