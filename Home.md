@@ -21,4 +21,10 @@ $char = $test->substring(1, 3)
           $length = assign:SmallInteger($char);
 $string = $length->square_root()
                  ->toString();
+
+$data = assign::ArrayList([$a, $b, $c, $d, $e, $f, $g]);
+
+$start_value = $data->first_value()->string_length();          // strlen(reset($data));
+$end_value   = $data->last_value()->string_length()->count();  // count(strlen(end($data);
 ```
+
