@@ -28,3 +28,11 @@ $start_value = $data->first_value()->string_length();          // strlen(reset($
 $end_value   = $data->last_value()->string_length()->count();  // count(strlen(end($data);
 ```
 
+* strpos
+* strrpos
+* stripos
+* strripos
+* strstr
+* strchr
+* strrchr
+* stristr
